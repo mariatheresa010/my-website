@@ -1,0 +1,118 @@
+{
+  "locations": [
+    {
+      "id": "1",
+      "name": "Lilies Bouquet",
+      "city": "Gabaldon Flower Shops",
+      "photo": "assets/images/f1.jpg",
+      "photo2": "assets/images/f1.jpg",
+      "availableUnits": "2,999.00",
+      "wifi": true,
+      "laundry": false,
+      "brand": "Blooms Flora",
+      "price": "2,999.00",
+      "description": "Fresh Flower Bouquet By Hannah."
+    },
+    {
+      "id": "2",
+      "name": "Red Roses & White Lilies",
+      "photo": "assets/images/f2.jpg",
+      "photo2": "assets/images/f2.jpg",
+      "availableUnits": "3,999.00",
+      "wifi": true,
+      "laundry": true,
+      "brand": "Blooms Flora",
+      "price": "3,999.00",
+      "description": "Fresh Flower Bouquet By Hannah."
+
+    },
+    {
+      "id": "3",
+      "name": "Pink Tulips",
+      "photo": "assets/images/f3.jpg",
+      "photo2": "assets/images/f3.jpg",
+      "availableUnits": "2,499.00",
+      "wifi": false,
+      "laundry": true,
+      "brand": "Blooms Flora",
+      "price": "2,499.00",
+      "description": "Fresh Flower Bouquet By Hannah."
+
+    },
+    {
+      "id": "4",
+      "name": "Daisies Bouquet",
+      "photo": "assets/images/f4.jpg",
+      "photo2": "assets/images/f4.jpg",
+      "availableUnits": "1,999.00",
+      "wifi": true,
+      "laundry": false,
+      "brand": "Blooms Flora",
+      "price": "1,999.00",
+      "description": "Fresh Flower Bouquet By Hannah."
+    },
+    {
+      "id": "5",
+      "name": "Mix Daisy Bouquet",
+      "photo": "assets/images/f6.jpg",
+      "photo2": "assets/images/f6.jpg",
+      "availableUnits": "2,999.00",
+      "wifi": true,
+      "laundry": true, 
+      "brand": "Blooms flora",
+      "price": "2,999.00",
+      "description": "Fresh Flower Bouquet By Hannah."
+
+    },
+    {
+      "id": "6",
+      "name": "Sunflower Bouquet",
+      "photo": "assets/images/f7.jpg",
+      "photo2": "assets/images/f7.jpg",
+      "availableUnits": "2,599.00",
+      "wifi": false,
+      "laundry": false,
+      "brand": "Blooms flora",
+      "price": "2,599.00",
+      "description": "Fresh Flower Bouquet By Hannah."
+
+
+    },
+    {
+      "id": "7",
+      "name": "Pink Carnation Bouquet",
+      "photo": "assets/images/f8.jpg",
+      "photo2": "assets/images/f8.jpg",
+      "availableUnits": "4,599.00",
+      "wifi": true,
+      "laundry": false,
+      "brand": "Blooms Flora",
+      "price": "4,599.00",
+      "description": "Fresh Flower Bouquet By Hannah."
+
+
+    },
+    {
+      "id": "8",
+      "name": "Sunshine Bouquet",
+      "photo": "assets/images/f9.jpg",
+      "photo2": "assets/images/f9.jpg",
+      "availableUnits": "5,499.00",
+      "wifi": true,
+      "laundry": true,
+      "brand": "Blooms flora",
+      "description": "Fresh Flower Bouquet By Hannah."
+
+
+    }
+   
+  ],
+  "memberships": [
+    {
+      "id": "1",
+      "type": "Monthly",
+      "price": 1500,
+      "durationDays": 30
+    }
+  ]
+}
